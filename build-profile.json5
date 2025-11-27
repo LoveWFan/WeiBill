@@ -1,0 +1,46 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "./keystore/default_oh-bill_YpAB2AkEMNdOwiLHpqhS-buGsc8845z8QTxvdAbFzKw=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001BA7929ABA118CD297DC9077BE8F4D9EDE944FDED841B4811A17B4B2573BDB6B7C86C7F838FDD260",
+          "profile": "./keystore/default_oh-bill_YpAB2AkEMNdOwiLHpqhS-buGsc8845z8QTxvdAbFzKw=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "./keystore/default_oh-bill_YpAB2AkEMNdOwiLHpqhS-buGsc8845z8QTxvdAbFzKw=.p12",
+          "storePassword": "0000001B462D6A9A0D59A5965CE896D47C40914CCCE7E8B1ADE5EB79D7E174D1185C1948BEBE3360E39A02"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compatibleSdkVersion": "4.0.0(10)",
+        "runtimeOS": "HarmonyOS",
+        "targetSdkVersion": "4.0.0(10)"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "common",
+      "srcPath": "./common"
+    }
+  ]
+}
